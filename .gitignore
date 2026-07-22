@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Translations
+*.mo
+*.po
+*.pot
+
+# Excluded Addons
+community-addons
+community-addons/
+
+# VSCode
+.vscode/
+!.vscode/launch.json
