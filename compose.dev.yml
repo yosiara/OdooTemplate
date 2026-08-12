@@ -29,6 +29,7 @@ services:
       - "8069:8069"  # Odoo web
       - "5678:5678"  # Debugger
       - "8072:8072"  # Web socket
+    tty: true
     command: --dev=all
 
   db:
@@ -57,8 +58,8 @@ services:
 
 volumes:
   odoo-data:
-    name: odoo-data-${CONTAINER_NAME}
+    name: odoo-data-${VOLUME_NAME}
   postgres-odoo-data:
-    name: postgres-odoo-data-${CONTAINER_NAME}
+    name: postgres-odoo-data-${VOLUME_NAME}
   pgadmin-odoo-data:
-    name: pgadmin-odoo-data-${CONTAINER_NAME}
+    name: pgadmin-odoo-data-${VOLUME_NAME}
